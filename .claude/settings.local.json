@@ -1,0 +1,16 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(/Applications/Firefox.app/Contents/MacOS/firefox --headless --profile /tmp/ff-ss5 --screenshot \"/Users/lynda/Downloads/Website design/screenshot.png\" --window-size=1200 \"file:///Users/lynda/Downloads/Website%20design/index.html\")",
+      "Bash(/Applications/Firefox.app/Contents/MacOS/firefox --headless --profile /tmp/ff-ss6 --screenshot \"/Users/lynda/Downloads/Website design/screenshot.png\" --window-size=1200 \"file:///Users/lynda/Downloads/Website%20design/index.html\")",
+      "Bash(/Applications/Firefox.app/Contents/MacOS/firefox --headless --profile /tmp/ff-ss7 --screenshot \"/Users/lynda/Downloads/Website design/screenshot.png\" --window-size=1200 \"file:///Users/lynda/Downloads/Website%20design/index.html\")",
+      "Bash(/Applications/Firefox.app/Contents/MacOS/firefox --headless --profile /tmp/ff-ss8 --screenshot \"/Users/lynda/Downloads/Website design/screenshot.png\" --window-size=1200 \"file:///Users/lynda/Downloads/Website%20design/index.html\")",
+      "Bash(/Applications/Firefox.app/Contents/MacOS/firefox --headless --profile /tmp/ff-ss9 --screenshot \"/Users/lynda/Downloads/Website design/screenshot.png\" --window-size=1200 \"file:///Users/lynda/Downloads/Website%20design/index.html\")",
+      "Bash(/Applications/Firefox.app/Contents/MacOS/firefox --headless --profile /tmp/ff-ss10 --screenshot \"/Users/lynda/Downloads/Website design/screenshot.png\" --window-size=1200 \"file:///Users/lynda/Downloads/Website%20design/index.html\")",
+      "Bash(/Applications/Firefox.app/Contents/MacOS/firefox --headless --profile /tmp/ff-ss1 --screenshot \"/Users/lynda/Downloads/Website design/screenshot.png\" --window-size=1200 \"file:///Users/lynda/Downloads/Website%20design/index.html\")",
+      "Bash(/Applications/Firefox.app/Contents/MacOS/firefox --headless --profile /tmp/ff-ss2 --screenshot \"/Users/lynda/Downloads/Website design/screenshot.png\" --window-size=1200 \"file:///Users/lynda/Downloads/Website%20design/index.html\")",
+      "Bash(/Applications/Firefox.app/Contents/MacOS/firefox --headless --profile /tmp/ff-ss3 --screenshot \"/Users/lynda/Downloads/Website design/screenshot.png\" --window-size=1200 \"file:///Users/lynda/Downloads/Website%20design/index.html\")",
+      "Bash(/Applications/Firefox.app/Contents/MacOS/firefox --headless --profile /tmp/ff-ss4 --screenshot \"/Users/lynda/Downloads/Website design/screenshot.png\" --window-size=1200 \"file:///Users/lynda/Downloads/Website%20design/index.html\")"
+    ]
+  }
+}
